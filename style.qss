@@ -1,0 +1,127 @@
+QMainWindow {
+  background-color: #e5e5e5;
+}
+
+QPushButton {
+  background-color: #007bff;
+  height: auto;
+  color: #ffffff;
+  border: 2px solid #555;
+  border-radius: 5px;
+}
+
+QPushButton:disabled {
+  background-color: #494949;
+  border: 1px solid #6c757d;
+  color: #adadad;
+}
+
+QPushButton:hover {
+  background-color: #0056b3;
+}
+
+QLabel {
+  color: #2f2f2f;
+}
+
+QLineEdit {
+  background-color: #dadada;
+  color: #2f2f2f;
+  border: 1px solid #555;
+  border-radius: 5px;
+}
+
+QSpinBox {
+  background-color: #dadada;
+  color: #2f2f2f;
+  border: 1px solid #555;
+  border-radius: 5px;
+}
+
+QSpinBox::up-arrow {
+    image: url(":/icons/up.svg");
+}
+
+QSpinBox::down-arrow {
+    image: url(":/icons/down.svg");
+}
+
+#tagsFrame {
+  display: none;
+  /*background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #000000;*/
+}
+
+#commentWidget {
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #000000;
+}
+
+#trackWidget {
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #000000;
+}
+
+#yearWidget {
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #000000;
+}
+
+#genreWidget {
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #000000;
+}
+
+#albumWidget {
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #000000;
+}
+
+#artistWidget {
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #000000;
+}
+
+#titleWidget {
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #000000;
+}
+
+#fileWidget {
+  border-radius: 12px;
+  border: 1px solid #000000;
+  background: #ffffff;
+}
+
+#coverWidget {
+  border-radius: 12px;
+  border: 1px solid #000000;
+  background: #ffffff;
+}
+
+QSlider::groove {
+  height: 6px;
+  background: #555;
+  border-radius: 3px;
+}
+
+QSlider::handle {
+  background: #2b92ff;
+  border: 1px solid #555;
+  width: 14px;
+  margin: -4px 0;
+  border-radius: 7px;
+}
+
+QSlider::sub-page {
+    background: #0056b3;
+    border-radius: 3px;
+}

@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/styles">
+        <file>style.qss</file>
+    </qresource>
+    <qresource prefix="/icons">
+        <file>up.svg</file>
+        <file>down.svg</file>
+    </qresource>
+</RCC>
